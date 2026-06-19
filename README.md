@@ -1,6 +1,6 @@
 # PowerBI-Sales-Dashboard
 # Content
-Dashboard screenshots
-Description
-KPIs analyzed
+Dashboard screenshots,
+Description,
+KPIs analyzed.
 
